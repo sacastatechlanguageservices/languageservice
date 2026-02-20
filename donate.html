@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Support HopeRise Foundation with a donation. Your generosity helps fund education, healthcare, and sustainable development programs.">
+  <title>Donate - HopeRise Foundation</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================
+       HEADER / NAVIGATION
+       ============================================ -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <!-- REPLACE: Add your NGO logo image below -->
+        <img src="images/logo.png" alt="HopeRise Foundation Logo">
+        <span>HopeRise</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="works.html">Works</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="donate.html" class="btn-nav-donate">Donate</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       DONATE HERO SECTION
+       ============================================ -->
+  <section class="donate-hero" id="main">
+    <div class="container">
+      <h1>Make a Donation</h1>
+      <p>Your generosity empowers us to build schools, deliver healthcare, provide clean water, and create opportunities for thousands of people worldwide.</p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       DONATION FORM + SIDEBAR
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="donate-layout">
+        <!-- Donation Form -->
+        <div class="donate-form-wrapper fade-in">
+          <h2>Your Donation</h2>
+          <form id="donateForm" novalidate>
+            <!-- Quick Amount Selection -->
+            <div class="form-group">
+              <label>Select an Amount</label>
+              <div class="amount-options">
+                <button type="button" class="amount-option" data-amount="25">$25</button>
+                <button type="button" class="amount-option" data-amount="50">$50</button>
+                <button type="button" class="amount-option" data-amount="100">$100</button>
+                <button type="button" class="amount-option" data-amount="250">$250</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="donateAmount">Custom Amount ($) *</label>
+              <input type="number" id="donateAmount" name="amount" placeholder="Enter amount" min="1" step="0.01" required>
+              <span class="error-message">Please enter a valid donation amount.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="donateName">Full Name *</label>
+              <input type="text" id="donateName" name="name" placeholder="Enter your full name" required>
+              <span class="error-message">Please enter your name.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="donateEmail">Email Address *</label>
+              <input type="email" id="donateEmail" name="email" placeholder="Enter your email address" required>
+              <span class="error-message">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="donatePayment">Payment Method</label>
+              <!-- REPLACE: Integrate a real payment gateway (Stripe, PayPal, etc.) -->
+              <select id="donatePayment" name="payment_method">
+                <option value="credit_card">Credit Card</option>
+                <option value="debit_card">Debit Card</option>
+                <option value="paypal">PayPal</option>
+                <option value="bank_transfer">Bank Transfer</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="donateFrequency">Donation Frequency</label>
+              <select id="donateFrequency" name="frequency">
+                <option value="one_time">One-Time Donation</option>
+                <option value="monthly">Monthly</option>
+                <option value="quarterly">Quarterly</option>
+                <option value="annually">Annually</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="donateMessage">Leave a Message (Optional)</label>
+              <textarea id="donateMessage" name="message" placeholder="Any message you'd like to share..." rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-secondary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">
+              Donate Now
+            </button>
+
+            <div class="form-success">
+              Thank you for your generous donation! A confirmation email will be sent to you shortly.
+            </div>
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="donate-sidebar fade-in">
+          <!-- Impact Card -->
+          <div class="impact-card">
+            <h3>Your Impact</h3>
+            <ul>
+              <li>$25 provides school supplies for one child for a year</li>
+              <li>$50 funds clean water access for a family of five</li>
+              <li>$100 covers a month of medical care for a rural clinic</li>
+              <li>$250 sponsors a community health worker for a quarter</li>
+              <li>$500 helps build a classroom in a rural school</li>
+            </ul>
+          </div>
+
+          <!-- Trust & Security Badges -->
+          <div class="trust-card">
+            <h3>Safe & Secure</h3>
+            <p style="font-size: 0.9rem; color: var(--color-text-light); margin-bottom: 1rem;">Your donation is processed securely. We are a verified non-profit organization.</p>
+            <!-- REPLACE: Add real security/trust badge images below -->
+            <div class="trust-badges">
+              <div class="trust-badge">
+                <img src="images/badge-ssl.png" alt="SSL Secured">
+              </div>
+              <div class="trust-badge">
+                <img src="images/badge-nonprofit.png" alt="Verified Non-Profit">
+              </div>
+              <div class="trust-badge">
+                <img src="images/badge-charity.png" alt="Charity Navigator Rated">
+              </div>
+              <div class="trust-badge">
+                <img src="images/badge-payment.png" alt="Secure Payment">
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial / Quote -->
+          <div class="trust-card">
+            <h3>Donor Testimonial</h3>
+            <blockquote style="font-style: italic; color: var(--color-text-light); font-size: 0.95rem; line-height: 1.7; border-left: 3px solid var(--color-primary); padding-left: 1rem; margin: 0;">
+              "Contributing to HopeRise Foundation has been one of the most rewarding experiences. I've seen firsthand how my donations have helped build schools and provide clean water to communities in need."
+            </blockquote>
+            <p style="margin-top: 0.75rem; font-weight: 600; font-size: 0.9rem;">- Emily R., Monthly Donor</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>HopeRise Foundation</h4>
+          <p>A non-profit organization committed to creating lasting change through education, healthcare, and sustainable development programs around the world.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook" title="Facebook">FB</a>
+            <a href="#" class="social-link" aria-label="Twitter" title="Twitter">TW</a>
+            <a href="#" class="social-link" aria-label="Instagram" title="Instagram">IG</a>
+            <a href="#" class="social-link" aria-label="LinkedIn" title="LinkedIn">LI</a>
+            <a href="#" class="social-link" aria-label="YouTube" title="YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="works.html">Our Works</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Programs</h4>
+          <ul>
+            <li><a href="works.html">Education</a></li>
+            <li><a href="works.html">Healthcare</a></li>
+            <li><a href="works.html">Clean Water</a></li>
+            <li><a href="works.html">Environment</a></li>
+            <li><a href="works.html">Women Empowerment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li>123 Hope Street, Suite 100</li>
+            <li>New York, NY 10001</li>
+            <li>info@hoperise.org</li>
+            <li>+1 (555) 123-4567</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 HopeRise Foundation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
